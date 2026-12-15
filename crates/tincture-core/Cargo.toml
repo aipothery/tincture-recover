@@ -1,0 +1,21 @@
+[package]
+name = "tincture-core"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "Auditable MIT BLAKE3, quick_blake3, TINCENC1/2/3, SecretBox, and offsite catalog recovery core for Tincture"
+
+[dependencies]
+blake3.workspace = true
+chrono.workspace = true
+hex.workspace = true
+ring.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+zeroize.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
